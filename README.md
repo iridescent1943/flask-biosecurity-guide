@@ -1,7 +1,7 @@
 ## A Short Introduction
 
-**Live Demo**: https://yinghua1157910.pythonanywhere.com/login
-<small>Username/Password: `staff.will` / `FridayNightWine*2024`</small>
+**Live Demo**: <https://yinghua1157910.pythonanywhere.com/login>
+Username/password: `staff.will` / `FridayNightWine*2024`
 
 > This web application provides information on ocean pests and diseases present in New Zealand. It includes a single login system for 3 different types of users, including admin, staff and mariners. Once logged in, the user will be taken to a tailored home page with a tailored dashboard, so that the user can only access the routes and perform the actions relevant to the user role, to ensure data safety and integrity.
 
